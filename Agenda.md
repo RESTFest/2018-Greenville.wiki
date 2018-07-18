@@ -1,5 +1,4 @@
 # Workshop Wednesday - September 26
-{: #workshop }
 
 Coming to the early tutorial day on [[Workshop Wednesday|Workshop]]? Checkout [[that page|Workshop]] for more info!
 
