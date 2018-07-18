@@ -3,3 +3,4 @@
 [[People]]
 
 [REST Fest East 2018](https://2018.restfest.org/east/)
+[Code of Conduct](http://2018.restfest.org/east/code_of_conduct.html)
