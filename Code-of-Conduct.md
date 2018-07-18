@@ -1,0 +1,1 @@
+Collaboration is core to what makes a REST Fest a REST Fest. Consequently, we're asking ticket purchasers to agree to abide by this [Code of Conduct](http://2018.restfest.org/east/code_of_conduct.html) when assigning their tickets. *Thanks for being awesome!*
