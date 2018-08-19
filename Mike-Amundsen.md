@@ -1,0 +1,27 @@
+## Mike Amundsen
+
+![alt text](http://amundsen.com/images/mca-photos/mca-icon-d.jpg "Mike Amundsen")
+
+Mike Amundsen is Director of API Architecture for CA Technologies, and part of CA's [APIAcademy](http://apiacademy.co). He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
+
+ * http://twitter.com/mamund
+ * http://amundsen.com
+ * http://github.com/mamund
+ * http://linkedin.com/in/mamund
+
+## Proposed Talks
+TBD
+
+<!--
+### Hypermedia Patterns [Featured-Talk](Featured-Talk)
+_Code Patterns and Best Practices for Building Autonomous Clients_
+
+The speed of feature release for web and mobile apps continues to increase, but it can grow costly and time consuming to constantly rebuild and redeploy client applications—especially through app stores, where updates can take more than a week to appear. What if you could add new features to an existing client without repeatedly installing new versions of the application? What would the code look like? What changes are needed to create a client that can adapt to changes in the service API? How much change is reasonably possible when both the client and API are able to evolve over time?
+
+### An Introduction to Application-Level Profile Semantics (ALPS) [Five-In-Five](Five-In-Five)
+This is a short straightforward into into ALPS and attempts to answer the questions: _"What is ALPS? and why would someone want to use it?"_ 
+
+ * [[ InfoQ Article on ALPS by Mark Foster | https://www.infoq.com/articles/programming-semantic-profiles]]
+ * [[ ALPS Draft Spec | https://tools.ietf.org/html/draft-amundsen-richardson-foster-alps-02]]
+ * Slides (TBD)
+-->
