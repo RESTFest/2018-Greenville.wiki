@@ -1,0 +1,1 @@
+Looking forward to my first RestFest,  I've developed a few integration applications with REST to date.  I'm embarking on adding REST interfaces to a large legacy application (legacy IoT if you can believe such a thing exists!).
