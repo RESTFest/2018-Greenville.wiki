@@ -11,3 +11,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 5. [[Aaron Hedges|dashron]]
 6. [[Eric Oestrich|Eric Oestrich]]
 7. [[Dustin Getz]] – Hyperfiddle
+8. [[Laura Moore|lauramoore]] 
