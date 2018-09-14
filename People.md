@@ -19,7 +19,6 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Arnaud Lauret]]
 1. [[Paul Sullivan]]
 1. [[Doug Cone]]
-1. [[Dustin Getz]]
 1. [[Balaji Radhakrishnan]]
 1. [[Andrew Anderson]]
 1. [[Steven Willmott]]
