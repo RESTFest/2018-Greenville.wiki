@@ -1,6 +1,6 @@
 # Workshop Wednesday - September 26
 
-Coming to the early tutorial day on [[Workshop Wednesday|Workshop]]? Checkout [[that page|Workshop]] for more info!
+Coming to the early tutorial day on [Workshop Wednesday](https://github.com/RESTFest/2018-workshop-day/blob/master/agenda.md#working-proposal-for-web-wednesday-workshop)? Checkout [that repo](https://github.com/RESTFest/2018-workshop-day/) for more info!
 
 # Main Event Agenda
 
