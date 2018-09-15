@@ -10,7 +10,7 @@ Mike Amundsen is Lead API Architecte for the [API Academy](http://apiacademy.co)
  * http://linkedin.com/in/mamund
 
 ## Proposed Talks
-TBD
+Below are some talk topics/ideas for this year's event.
 
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
@@ -22,7 +22,7 @@ DISCO is a simple language for managing the adding/removing of services as well 
 
  * [[ The Open-DISCO Specification | http://www.open-disco.org/]]
  * [[ Sample DISCO Registry in NodeJS (repo) | https://github.com/rwmbook/registry]]
- * [[ Live DISCO Registry PoC || http://rwmbook-registry.herokuapp.com/]]
+ * [[ Live DISCO Registry PoC | http://rwmbook-registry.herokuapp.com/]]
  * Slides (TBD)
 
 ### An Introduction to Application-Level Profile Semantics (ALPS) [Five-In-Five](Five-In-Five)
