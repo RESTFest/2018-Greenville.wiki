@@ -6,7 +6,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 
 ## Thursday - September 27 - Hack Day!
 
-...
+[[Hack Day|HackDay]] ideas in progress! Input welcome!
 
 ## Friday - September 28 - Stack Day / Lightning talks / Keynote
 
