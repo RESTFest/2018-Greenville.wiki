@@ -11,7 +11,7 @@ Right in the heart of downtown Greenville, SC!
 
 #### REST Fest 2018 Greenville Content
  * [[What Is REST Fest?|WhatIsRESTFest]]
- * [[Workshop Wednesday|Workshop]] - September 26th is Workshop Wednesday!
+ * [Workshop Wednesday](https://github.com/RESTFest/2018-workshop-day/blob/master/agenda.md#working-proposal-for-web-wednesday-workshop) - September 26th is Workshop Wednesday!
  * [[Agenda|Agenda]] - start here for Hack Day, Stack Day, 5in5's etc.
  * [[People|People]] - post your attendee/speaker bio and talks here!
  * [[Panels|panels]] - Lead a Panel Discussion
