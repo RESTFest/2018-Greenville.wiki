@@ -12,11 +12,18 @@ Mike Amundsen is Lead API Architecte for the [API Academy](http://apiacademy.co)
 ## Proposed Talks
 TBD
 
-<!--
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
 
 The speed of feature release for web and mobile apps continues to increase, but it can grow costly and time consuming to constantly rebuild and redeploy client applications—especially through app stores, where updates can take more than a week to appear. What if you could add new features to an existing client without repeatedly installing new versions of the application? What would the code look like? What changes are needed to create a client that can adapt to changes in the service API? How much change is reasonably possible when both the client and API are able to evolve over time?
+
+### Learning to Love DISCO (Discovering Interoperative Services for Continuous Operation) [Five-In-Five](Five-In-Five)
+DISCO is a simple language for managing the adding/removing of services as well as the ability to search ("find") and make connections with ("bind") registered services. 
+
+ * [[ The Open-DISCO Specification | http://www.open-disco.org/]]
+ * [[ Sample DISCO Registry in NodeJS (repo) | https://github.com/rwmbook/registry]]
+ * [[ Live DISCO Registry PoC || http://rwmbook-registry.herokuapp.com/]]
+ * Slides (TBD)
 
 ### An Introduction to Application-Level Profile Semantics (ALPS) [Five-In-Five](Five-In-Five)
 This is a short straightforward into into ALPS and attempts to answer the questions: _"What is ALPS? and why would someone want to use it?"_ 
@@ -24,4 +31,3 @@ This is a short straightforward into into ALPS and attempts to answer the questi
  * [[ InfoQ Article on ALPS by Mark Foster | https://www.infoq.com/articles/programming-semantic-profiles]]
  * [[ ALPS Draft Spec | https://tools.ietf.org/html/draft-amundsen-richardson-foster-alps-02]]
  * Slides (TBD)
--->
