@@ -2,7 +2,7 @@
 
 Thanks to our generous HEAD sponsors over the past years, we've collected 6+ years of video content from various REST Fest events. What if we gave that collection its own API?
 
-Most of the videos are already available via [Vimeo's API](https://developer.vimeo.com/api/guides/start)--which is great btw! 😄 However, what if we wanted that same API output represented in Collection+JSON, or AtomPub, or SIREN, or...
+Most of the videos are already available via [Vimeo's API](https://developer.vimeo.com/api/start)--which is great btw! 😄 However, what if we wanted that same API output represented in Collection+JSON, or AtomPub, or SIREN, or...
 
 Meet the [Representor Pattern](https://github.com/the-hypermedia-project/charter#representor-pattern)!
 
