@@ -1,0 +1,1 @@
+Recovering CEO. Previously the co-founder of 3scale, APISTRAT, APIS.json and a few other things. Currently, run the API Management business at Red Hat Inc. 
