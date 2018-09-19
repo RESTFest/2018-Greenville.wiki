@@ -1,16 +1,17 @@
 # Arnaud Lauret (aka. API Handyman)
 
 <img src="https://avatars2.githubusercontent.com/u/10104551?v=3&s=240">  
+
 Arnaud Lauret aka The API Handyman, wearer of cool T-shirts and lightsaber.
 Currently writing a book about API design: The Design Of Everyday APIs.
 Also API Architect at Natixis (french banking group).
 
-[API Handyman blog](http://apihandyman.io)
-[The Design Of Everyday APIs book](https://www.manning.com/books/the-design-of-everyday-apis)  
-[API Stylebook](http://apistylebook.com)
-[Twitter @apihandyman](https://twitter.com/apihandyman)  
-[Twitter @arno_di_loreto](https://twitter.com/arno_di_loreto)  
-[Github arno-di-loreto](https://github.com/arno-di-loreto)  
+- [API Handyman blog](http://apihandyman.io)
+- [The Design Of Everyday APIs book](https://www.manning.com/books/the-design-of-everyday-apis)  
+- [API Stylebook](http://apistylebook.com)
+- [Twitter @apihandyman](https://twitter.com/apihandyman)  
+- [Twitter @arno_di_loreto](https://twitter.com/arno_di_loreto)  
+- [Github arno-di-loreto](https://github.com/arno-di-loreto)  
 
 ## Proposed Talks
 
