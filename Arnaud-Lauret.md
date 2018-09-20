@@ -1,5 +1,3 @@
-# Arnaud Lauret (aka. API Handyman)
-
 <img src="https://avatars2.githubusercontent.com/u/10104551?v=3&s=240">  
 
 Arnaud Lauret aka The API Handyman, wearer of cool T-shirts and lightsaber.
