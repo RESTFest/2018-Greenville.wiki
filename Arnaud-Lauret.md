@@ -5,7 +5,7 @@ Currently writing a book about API design: The Design Of Everyday APIs.
 Also API Architect at Natixis (french banking group).
 
 - [API Handyman blog](http://apihandyman.io)
-- [The Design Of Everyday APIs book](https://www.manning.com/books/the-design-of-everyday-apis)  
+- [The Design Of Everyday APIs book](http://bit.ly/everyday-apis)  
 - [API Stylebook](http://apistylebook.com)
 - [Twitter @apihandyman](https://twitter.com/apihandyman)  
 - [Twitter @arno_di_loreto](https://twitter.com/arno_di_loreto)  
