@@ -10,8 +10,23 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 
 ## Friday - September 28 - Stack Day / Lightning talks / Keynote
 
+### Morning Talks
 ...
+
+### Afternoon Talks
+
+### Evening
+[Keynote](http://2018.restfest.org/east/schedule.html#keynote) by Kin Lane
+
+[[Board Games |Board-Games]]
 
 ## Saturday - September 29 - Final Day! / Lightning talks / After Party
 
+### Morning Talks
 ...
+
+### Afternoon Talks
+
+### Evening
+
+**After Party!**
