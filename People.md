@@ -25,3 +25,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Bethany Oestrich]]
 1. [[Kin Lane]]
 1. [[Bradley Grace]]
+1. [[Alex Dresko]]
