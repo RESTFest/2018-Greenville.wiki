@@ -2,6 +2,10 @@
 
 Jason Desrosiers is a software consultant with [8th Light](https://8thlight.com/). He is passionate about Hypermedia, Test Driven Development, clean code, programming languages, and agile methodologies.
 
+* Github: [jdesrosiers](https://github.com/jdesrosiers)
+* Twitter: [@jasondesrosiers](https://twitter.com/jasondesrosiers)
+* Blog: [Jason Desrosiers](https://8thlight.com/blog/jason-desrosiers/)
+
 ## Hypermedia
 
 Jason is interested in generic hypermedia clients, which he calls hypermedia "browsers". He is in the early stages of developing a new hypermedia media type and building a reference implementation of a browser for that media type.
