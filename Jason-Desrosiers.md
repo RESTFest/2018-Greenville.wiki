@@ -4,7 +4,7 @@ Jason Desrosiers is a software consultant with [8th Light](https://8thlight.com/
 
 * Github: [jdesrosiers](https://github.com/jdesrosiers)
 * Twitter: [@jasondesrosiers](https://twitter.com/jasondesrosiers)
-* Blog: [Jason Desrosiers](https://8thlight.com/blog/jason-desrosiers/)
+* Blog: [Jason Desrosiers @ 8thLight](https://8thlight.com/blog/jason-desrosiers/)
 
 ## Hypermedia
 
