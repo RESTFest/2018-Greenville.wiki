@@ -6,6 +6,10 @@ Elixir developer interested in writing APIs.
 - http://oestrich.org
 - http://github.com/oestrich
 
+Hack day:
+- https://github.com/oestrich/ex_venture/blob/master/lib/representer.ex
+- https://github.com/oestrich/ex_venture/blob/master/lib/web/views/class_view.ex
+
 5in5 Ideas:
 - Handling crashes in your app with OTP
 - Real time APIs
