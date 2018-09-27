@@ -13,7 +13,7 @@ Also API Architect at Natixis (french banking group).
 
 ## Proposed Talks
 
-### The Design Of Everyday APIs [Featured-Talk](Featured-Talk)
+### The Design Of Everyday APIs [Featured-Talk](Featured-Talk) (approx. 20 minutes)
 
 Well-designed APIs are a joy to use; poorly-designed APIs are cumbersome, confusing and frustrating, just like everyday things. Would you buy a Kitchen Radar 3000? Are you able to use any washing machine instantly without reading user manual? Why the QWERTY keyboard was invented? Like everyday things, APIs must have a clear purpose, must be used easily by anyone and are constrained by their environment. Making a parallel between everyday things design and API design helps to expose simple but fundamentals design principles than can be applied to the design of any type of API.
 
