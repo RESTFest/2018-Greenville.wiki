@@ -1,0 +1,1 @@
+Web application developer. Currently works on enterprise CRM challenges leveraging Laravel, Drupal, and WordPress. Big fan of VueJS, NodeJS, and Docker
