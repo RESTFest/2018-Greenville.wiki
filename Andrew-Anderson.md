@@ -7,3 +7,8 @@ Andrew Anderson is the lead web developer at [Ronningen Design](https://ronninge
 * https://www.substratalcode.com
 * https://github.com/deep-spaced
 * https://twitter.com/deep_spaced
+
+### Proposed Talks
+
+* A brief introduction to Netlify
+* VS Code plugins for fun and profit
