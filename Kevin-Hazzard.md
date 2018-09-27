@@ -1,5 +1,1 @@
-I run a team of developers for a large consumer products company. We have lots of APIs and we're doing a lot of things wrong or at least not as well as we could. I'm coming to RESTFest East to share some of our challenges (and a few successes) and to listen and learn.
-
-Our infrastructure is in Azure. We use Azure Functions, classic WebAPIs written in C# (mostly) and some Node.js apps using Express. All of our APIs are exposed through Azure API Management for geo-redundancy, caching, OAuth2 (via OpenID and Azure Active Directory). We write a lot of orchestrations that route API calls to various suppliers so we're swapping authentication schemes in API Management to get to back-end services. For our own data stores, we use Redis Cache, Azure SQL and Cosmos DB (SQL API).
-
-If anyone wants me to share my experiences related to Azure API Management, especially policy writing and configuration, I'm happy to do that. Also, I can speak at length about asynchronous messaging between API layers using Azure Event Hubs.
+Sorry, all. I made it to Greenville Wednesday evening and got a call about an emergency at home. I wish I could be with you all. Maybe next year.
