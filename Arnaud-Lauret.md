@@ -17,6 +17,6 @@ Also API Architect at Natixis (french banking group).
 
 Well-designed APIs are a joy to use; poorly-designed APIs are cumbersome, confusing and frustrating, just like everyday things. Would you buy a Kitchen Radar 3000? Are you able to use any washing machine instantly without reading user manual? Why the QWERTY keyboard was invented? Like everyday things, APIs must have a clear purpose, must be used easily by anyone and are constrained by their environment. Making a parallel between everyday things design and API design helps to expose simple but fundamentals design principles than can be applied to the design of any type of API.
 
-### Standards [Five-In-Five](Five-In-Five)
+### Standards Quizz [Five-In-Five](Five-In-Five)
 
-Let's discover more or less API related standards
+Let's discover more or less API related standards with a quizz (you're not allowed to cheat using your smartphone or computer 😜).
