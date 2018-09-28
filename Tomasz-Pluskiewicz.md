@@ -15,9 +15,9 @@ for libraries and tools to make building Hydra APIs possible in .NET and JavaScr
 
 ### Proposed Talks
 
-I can talk about my projects which stem out from the interest in Hydra:
+I can talk about my projects which stem out from the interest in Hydra. Most important are:
 
-1. Argolis - .NET Hydra server
-1. lit-any - flexible UI building library
-1. Alcaeus - Hydra client library in TypeScript
-1. Hydra Console - the combination of all the above
+1. [Argolis](https://github.com/wikibus/argolis) - .NET Hydra server
+1. [lit-any](https://wikibus.github.io/lit-any) - flexible UI building library
+1. [Alcaeus](https://alcaeus.hydra.how) - Hydra client library in TypeScript
+1. [Hydra Console](https://github.com/wikibus/Augean.Console) - the combination of all the above
