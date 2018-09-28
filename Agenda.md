@@ -39,11 +39,26 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 
 ## Saturday - September 29 - Final Day! / Lightning talks / After Party
 
-### Morning Talks
-...
-
-### Afternoon Talks
-
-### Evening
-
-**After Party!**
+- 8:30 - 9:00 : Welcome, Breakfast
+- 9:00 - 10:30 : 3 roughly ~20-30 minute talks
+  - ???
+  - ???
+  - ???
+- 10:30 - 10:45 : **Break**
+- 10:45 - 12:00 : 3 roughly ~20-30 minute talks
+  - ???
+  - ???
+  - ???
+- 12:00 - 1:00 : **Lunch**
+- 1:00 - 2:30 : 3 roughly ~20-30 minute talks
+  - ???
+  - ???
+  - ???
+- 2:30 - 3:00 : **Break**
+- 3:00 - 4:30 : 3 roughly ~20-30 minute talks
+  - ???
+  - ???
+  - ???
+- 4:30 - 4:45 : Daily Wrap Up
+- 4:45 - 6:30 : After Party!
+  - [Liberty Tap Room](https://goo.gl/maps/zgDT5dA8gTB2) near the [Greenville Drive Stadium](https://goo.gl/maps/vtfakvsnSp42)
