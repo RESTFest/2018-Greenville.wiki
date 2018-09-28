@@ -17,6 +17,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[Eric Oestrich]] - Real Time APIs, Looking over Gossip
   - [[Arnaud Lauret]]
   - [[Doug Cone]] - The RESTful Escape Room
+  - [[Kin Lane]] - 100% Client Side Apps On GitHub
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
   - ???
