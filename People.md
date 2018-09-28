@@ -11,7 +11,6 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Eric Oestrich|Eric Oestrich]]
 1. [[Dustin Getz]] – Hyperfiddle
 1. [[Laura Moore|lauramoore]] 
-1. [[Michael Campbell]]
 1. [[Jason Desrosiers]]
 1. [[Tomasz Pluskiewicz]]
 1. [[Arnaud Lauret]]
