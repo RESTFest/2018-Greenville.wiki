@@ -22,7 +22,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - ???
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
-  - [[Jason Desrosiers]] Jsonary Demo: A generic hypermedia browser for JSON Hyper-Schema
+  - [[Jason Desrosiers]] - Jsonary Demo: A generic hypermedia browser for JSON Hyper-Schema
   - ???
   - [[Steven Willmott]]: "The end of the beginning of APIs"
 - 2:30 - 3:00 : **Break**
