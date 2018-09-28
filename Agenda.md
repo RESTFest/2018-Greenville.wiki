@@ -10,8 +10,6 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 
 ## Friday - September 28 - Stack Day / Lightning talks / Keynote
 
-### Morning Talks
-
 - 8:30 - 9:00 : Welcome, Breakfast
 - 9:00 - 10:30 : 3 roughly ~20-30 minute talks
   - [[Eric Oestrich]] - Real Time APIs, Looking over Gossip
@@ -35,14 +33,10 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:30 : Grab Dinner **Near By**
 - 6:30 - 7:00 : **Espresso Bar Open**
-- 7:00 - 8:30 : Keynote by Kin Lane
-
-### Afternoon Talks
-
-### Evening
-[Keynote](http://2018.restfest.org/east/schedule.html#keynote) by Kin Lane
-
-[[Board Games |Board-Games]]
+- 7:00 - 8:30 : [Keynote](http://2018.restfest.org/east/schedule.html#keynote) by Kin Lane
+- 9:30 - until : [[Board Games |Board-Games]] & Fan-made [StarTrek Continues](https://startrekcontinues.com/) films
+  - [OpenWorks](http://joinopenworks.com/) 3rd floor space in [101 N Main St.](https://goo.gl/maps/vXRj8HFek8s)
+  - go to [Richardson St. Garage](https://goo.gl/maps/erCwZRVeX9R2), up to the 3rd floor, find the door on the south-side wall, ring the bell, play games, watch movies
 
 ## Saturday - September 29 - Final Day! / Lightning talks / After Party
 
