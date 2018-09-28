@@ -1,6 +1,6 @@
 [Slides](https://speakerdeck.com/smizell/going-beyond-json-representers-asts-and-code)
 
-## Some Projects
+## Some Projects Mentioned
 
 * [Refract Project](https://github.com/refractproject)
 * [Minim (Refract Library)](https://github.com/refractproject/minim)
