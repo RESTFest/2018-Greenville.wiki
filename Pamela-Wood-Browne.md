@@ -1,2 +1,1 @@
-[Women Who Code Greenville](https://www.womenwhocode.com/greenville) Director,
-[Code for Greenville](http://codeforgreenville.org/) Co-Organizer
+https://www.pamelawoodbrowne.com/now/
