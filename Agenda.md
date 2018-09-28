@@ -26,7 +26,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - ???
   - ???
-  - Steve Willmott: "The end of the beginning of APIs"
+  - [[Steve Willmott]]: "The end of the beginning of APIs"
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
   - ???
