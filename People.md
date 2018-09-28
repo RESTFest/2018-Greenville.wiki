@@ -14,7 +14,6 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Laura Moore|lauramoore]] 
 1. [[Michael Campbell]]
 1. [[Jason Desrosiers]]
-1. [[Kevin Hazzard]]
 1. [[Tomasz Pluskiewicz]]
 1. [[Arnaud Lauret]]
 1. [[Paul Sullivan]]
@@ -22,8 +21,11 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Balaji Radhakrishnan]]
 1. [[Andrew Anderson]]
 1. [[Steven Willmott]]
-1. [[Bethany Oestrich]]
 1. [[Kin Lane]]
 1. [[Bradley Grace]]
 1. [[Alex Dresko]]
 1. [[Pamela Wood Browne]]
+
+#### Couldn't make it after all... T_T
+1. [[Bethany Oestrich]]
+1. [[Kevin Hazzard]]
