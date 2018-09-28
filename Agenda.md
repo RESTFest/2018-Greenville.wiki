@@ -18,7 +18,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
   - [[Doug Cone]] - The RESTful Escape Room
-  - [[Alex Dresko]] - Finances, Enchanatress, Debugging, and maybe more...
+  - [[Alex Dresko]] - Finances, Enchanatress, Debugging, RSuter/SigSpec, Problem Details, and just try to get me to shut up, please.
   - ???
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
