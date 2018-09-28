@@ -29,7 +29,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
   - [[Stephen Mizell]]: Going Beyond JSON
   - [[Dustin Getz]]: Hyperfiddle: A hypermedia tool for making web apps in real-time
-  - ???
+  - [[Brad Grace]]
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:30 : Grab Dinner **Near By**
 - 6:30 - 7:00 : **Espresso Bar Open**
