@@ -23,3 +23,4 @@ Place to collect reading recommendations
 * [Neuromancer](https://www.goodreads.com/book/show/888628.Neuromancer) (and other Sprawl Trilogy Books)
 * [The Reality Disfunction](https://www.goodreads.com/book/show/45245.The_Reality_Dysfunction):
 * [Children of Time](https://www.goodreads.com/book/show/25499718-children-of-time):
+* [Leviathan Wakes](https://www.goodreads.com/book/show/8855321-leviathan-wakes) (and other Expanse books)
