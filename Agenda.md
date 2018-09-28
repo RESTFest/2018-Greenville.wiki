@@ -41,8 +41,8 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 
 - 8:30 - 9:00 : Welcome, Breakfast
 - 9:00 - 10:30 : 3 roughly ~20-30 minute talks
-  - [[Tomasz Pluskiewicz]] - My Hydra obsession: .NET server, TypeScript client, web component
   - ???
+  - [[Tomasz Pluskiewicz]] - My Hydra obsession: .NET server, TypeScript client, web components
   - ???
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
