@@ -8,7 +8,6 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Benjamin Young|bigbluehat]]
 1. [[Shelby Switzer]]
 1. [[Ryan McAllen|Ryan McAllen]]
-1. [[Aaron Hedges|dashron]]
 1. [[Eric Oestrich|Eric Oestrich]]
 1. [[Dustin Getz]] – Hyperfiddle
 1. [[Laura Moore|lauramoore]] 
@@ -33,3 +32,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 #### Couldn't make it after all... T_T
 1. [[Bethany Oestrich]]
 1. [[Kevin Hazzard]]
+1. [[Aaron Hedges|dashron]]
