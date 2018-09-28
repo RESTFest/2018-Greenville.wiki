@@ -48,7 +48,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]] - Using Web Sequence Diagrams for your APIs
   - ???
-  - [[Laura Moore]] - Security and Identity in APIs?
+  - [[Laura Moore|lauramoore]]  - Security and Identity in APIs?
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - ???
