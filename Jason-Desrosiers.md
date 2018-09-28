@@ -18,7 +18,7 @@ Jason is an expert in JSON Schema and is the top answer of [`jsonschema`](https:
 
 ## Jsonary Demo
 
-A demo of a JSON Hyper-Schema (Draft-04) API using the Jsonary browser. People tend to think of generic hypermedia clients (browsers) as a complex and difficult problem. This demo shows that the concept can be both simple and powerful.
+A demo of a JSON Hyper-Schema (Draft-04) API using the Jsonary browser. People tend to think of generic hypermedia clients (browsers) as a complex and difficult problem. This demo shows that the concept can be both simple and powerful. https://github.com/jdesrosiers/todo-api
 
 ## JSON Schema - The Good Parts
 
