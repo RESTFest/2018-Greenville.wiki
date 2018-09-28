@@ -19,7 +19,7 @@ I've been working on a set of CLI tools to make desgining, building, and documen
 
  * [[ Web Sequence Diagrams WebApp | https://www.websequencediagrams.com//]]
  * [[ wsd-gen CLI utility (repo) | https://github.com/mamund/wsd-gen]]
- * Slides (TBD)
+ * [[ Slides | http://amundsen.com/talks/2018-09-restfest/2018-09-restfest-wsd.pdf ]]
 
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
