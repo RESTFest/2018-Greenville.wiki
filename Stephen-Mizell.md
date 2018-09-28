@@ -1,3 +1,5 @@
+[Slides](https://speakerdeck.com/smizell/going-beyond-json-representers-asts-and-code)
+
 ## Some Projects
 
 * [Refract Project](https://github.com/refractproject)
