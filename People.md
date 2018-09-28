@@ -25,6 +25,8 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Bradley Grace]]
 1. [[Alex Dresko]]
 1. [[Pamela Wood Browne]]
+1. [[Mike Campbell]]
+1. [[Mark Freydl]]
 
 #### Couldn't make it after all... T_T
 1. [[Bethany Oestrich]]
