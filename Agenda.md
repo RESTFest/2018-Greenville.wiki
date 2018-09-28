@@ -14,12 +14,11 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 9:00 - 10:30 : 3 roughly ~20-30 minute talks
   - [[Eric Oestrich]] - Real Time APIs, Looking over Gossip
   - [[Arnaud Lauret]]
-  - [[Kin Lane]] - 100% Client Side Apps On GitHub
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
+  - [[Kin Lane]] - 100% Client Side Apps On GitHub
   - [[Doug Cone]] - The RESTful Escape Room
   - [[Alex Dresko]] - Finances, Enchanatress, Debugging, RSuter/SigSpec, Problem Details, and just try to get me to shut up, please.
-  - ???
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Jason Desrosiers]] - Jsonary Demo: A generic hypermedia browser for JSON Hyper-Schema
