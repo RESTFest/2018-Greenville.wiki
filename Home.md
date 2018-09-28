@@ -24,3 +24,7 @@ Right in the heart of downtown Greenville, SC!
 [Once you have a ticket](https://2018.restfest.org/east/), add your info to the [[people page|People]] with what you'd like to talk about. If you want to submit specific talks as a feature talks (vs. 5-in-5 / lightning talks), indicate that on your page!
 
 Check out the conference site for more info! <https://2018.restfest.org/east/>
+
+### Books
+
+[[Book Recommendations]]
