@@ -13,6 +13,9 @@ Hack day:
 5in5 Ideas:
 - Handling crashes in your app with OTP
 - Real time APIs
+  - https://gossip.haus/
+  - https://gossip.haus/docs
+  - https://github.com/oestrich/gossip
 
 Projects:
 - https://github.com/oestrich/ex_venture
