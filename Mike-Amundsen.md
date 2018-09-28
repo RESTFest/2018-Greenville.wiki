@@ -12,6 +12,15 @@ Mike Amundsen is Lead API Architecte for the [API Academy](http://apiacademy.co)
 ## Proposed Talks
 Below are some talk topics/ideas for this year's event.
 
+### Using Web Sequence Diagrams for your APIs
+_WSD: from design to docs_
+
+I've been working on a set of CLI tools to make desgining, building, and documention APIs easier to do and a bit more repeatable/reliable over time.  One of the tools I've been using lately is teh Web Sequence Diagram (WSD) web app. I'll show what WSD looks like, review the thinking behind it, and how it helps me design, document, and eventually build my APIs.
+
+ * [[ Web Sequence Diagrams WebApp | https://www.websequencediagrams.com//]]
+ * [[ wsd-gen CLI utility (repo) | https://github.com/mamund/wsd-gen]]
+ * Slides (TBD)
+
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
 
