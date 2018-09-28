@@ -30,7 +30,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[Steven Willmott]]: "The end of the beginning of APIs"
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
-  - ???
+  - [[Stephen Mizell]]: Going Beyond JSON
   - ???
   - ???
 - 4:30 - 4:45 : Daily Wrap Up
