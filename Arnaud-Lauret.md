@@ -19,7 +19,7 @@ Well-designed APIs are a joy to use; poorly-designed APIs are cumbersome, confus
 
 [Slides](https://speakerdeck.com/arnaudlauret/the-design-of-everyday-apis)
 
-### Standards Quizz [Five-In-Five](Five-In-Five)
+### Standardize all the things - The Quizz & Discussion [Five-In-Five](Five-In-Five)
 
 Let's discover more or less API related standards with a short quizz (you're not allowed to cheat using your smartphone or computer 😜) and we will also have an open discussion so you can share the one you use.
 
