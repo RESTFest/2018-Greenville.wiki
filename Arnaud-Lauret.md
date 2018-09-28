@@ -21,7 +21,7 @@ Well-designed APIs are a joy to use; poorly-designed APIs are cumbersome, confus
 
 ### Standards Quizz [Five-In-Five](Five-In-Five)
 
-Let's discover more or less API related standards with a quizz (you're not allowed to cheat using your smartphone or computer 😜).
+Let's discover more or less API related standards with a short quizz (you're not allowed to cheat using your smartphone or computer 😜) and we will also have an open discussion so you can share the one you use.
 
 ### The Lord Of API Designs [Featured-Talk](Featured-Talk) (approx. 20 minutes)
 
