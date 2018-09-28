@@ -28,6 +28,7 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Mike Campbell]]
 1. [[Mark Freydl]]
 1. [[David Gardner]]
+1. [[Stephen Mizell]]
 
 #### Couldn't make it after all... T_T
 1. [[Bethany Oestrich]]
