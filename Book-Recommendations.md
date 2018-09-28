@@ -7,7 +7,7 @@ Place to collect reading recommendations
 * [Learning GraphQL](http://shop.oreilly.com/product/0636920137269.do)
 * [RESTful Web APIs](http://restfulwebapis.com/)
 * [The ETTO Principle](https://www.amazon.com/ETTO-Principle-Efficiency-Thoroughness-Trade-Off-Sometimes/dp/0754676781)
-* "[The Design of Everyday APIs](https://www.manning.com/books/the-design-of-everyday-apis)": Arnaud Lauret
+* [The Design of Everyday APIs](https://www.manning.com/books/the-design-of-everyday-apis): Arnaud Lauret
 
 
 ### Non Technical, Non-Fiction 
@@ -16,4 +16,5 @@ Place to collect reading recommendations
 
 ### Fiction
 
-*
+* [Ender's Game](https://www.amazon.com/Enders-Ender-Quintet-Orson-Scott/dp/0812550706/ref=sr_1_2)
+* [Night Watch](https://www.amazon.com/Night-Watch-Discworld-Terry-Pratchett/dp/0062307401/ref=sr_1_1)
