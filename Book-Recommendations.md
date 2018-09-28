@@ -6,14 +6,14 @@ Place to collect reading recommendations
 * [RESTful Web Services Cookbook](http://shop.oreilly.com/product/9780596801694.do)
 * [Learning GraphQL](http://shop.oreilly.com/product/0636920137269.do)
 * [RESTful Web APIs](http://restfulwebapis.com/)
-* [The ETTO Principle](https://www.amazon.com/ETTO-Principle-Efficiency-Thoroughness-Trade-Off-Sometimes/dp/0754676781)
 * [The Design of Everyday APIs](https://www.manning.com/books/the-design-of-everyday-apis): Arnaud Lauret
 
 
 ### Non Technical, Non-Fiction 
 
-* [Happiness Hypothesis](https://www.goodreads.com/book/show/96884.The_Happiness_Hypothesis):
-
+* [The Happiness Hypothesis](https://www.goodreads.com/book/show/96884.The_Happiness_Hypothesis)
+* [The ETTO Principle](https://www.amazon.com/ETTO-Principle-Efficiency-Thoroughness-Trade-Off-Sometimes/dp/0754676781)
+* [Never Split The Difference](https://www.amazon.com/Never-Split-Difference-Negotiating-Depended/dp/0062407805/ref=sr_1_1?ie=UTF8&qid=1538162180&sr=8-1&keywords=split+the+difference)
 
 ### Fiction
 
