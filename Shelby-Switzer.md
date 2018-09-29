@@ -6,5 +6,7 @@ Open Data Advocate
 
 Writer
 
-### Proposed talks
-* Building public infrastructure with Open Referral
+## Talk
+
+Putting the 1-1 in Publ1c 1nfrastructure
+https://slides.com/switzerly/publ1c-1nfrastructure/
