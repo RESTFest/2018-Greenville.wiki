@@ -21,6 +21,7 @@ Place to collect reading recommendations
 * [Ender's Game](https://www.amazon.com/Enders-Ender-Quintet-Orson-Scott/dp/0812550706/ref=sr_1_2)
 * [Night Watch](https://www.amazon.com/Night-Watch-Discworld-Terry-Pratchett/dp/0062307401/ref=sr_1_1)
 * [Neuromancer](https://www.goodreads.com/book/show/888628.Neuromancer) (and other Sprawl Trilogy Books)
-* [The Reality Disfunction](https://www.goodreads.com/book/show/45245.The_Reality_Dysfunction):
-* [Children of Time](https://www.goodreads.com/book/show/25499718-children-of-time):
+* [The Reality Disfunction](https://www.goodreads.com/book/show/45245.The_Reality_Dysfunction)
+* [Children of Time](https://www.goodreads.com/book/show/25499718-children-of-time)
 * [Leviathan Wakes](https://www.goodreads.com/book/show/8855321-leviathan-wakes) (and other Expanse books)
+* [Century Rain](https://www.goodreads.com/book/show/89192.Century_Rain)
