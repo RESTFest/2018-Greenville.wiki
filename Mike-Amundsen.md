@@ -23,6 +23,7 @@ I've been working on a set of CLI tools to make desgining, building, and documen
  * [[ Slides | http://amundsen.com/talks/2018-09-restfest/ ]]
  * [[Sketch.systems | https://sketch.systems/ ]]
  * [[ PlantUML spec | http://plantuml.com/ ]] and [[ PlantUML for VS Code | https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml ]]
+ * [[ Graphs from Text | http://algoplay.com/2016/12/11/graphviz/ ]]
 
 <!--
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
