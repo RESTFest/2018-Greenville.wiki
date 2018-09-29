@@ -49,7 +49,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Doug Cone]] - Lando for Local development
-  - [[Mike Campbell]] - TBD
+  - [[Mike Campbell]] - What I've been working on, PowerShell generated Endpoint
   - [[Shelby Switzer]] - Putting the 1-1 in Publ1c 1nfrastructure
   - [[David Gardner]] - Why do you build it?
 - 2:30 - 3:00 : **Break**
@@ -61,7 +61,6 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[Arnaud Lauret]] (5 min, if time) - You say potato. I say potahto. 
    - [[Laura Moore | lauramoore]] (5 min) Cross Check Patterns - TDD for your team meetings
   - [[Dustin Getz]] (5 min) GraphQL vs Links: are they two sides of the same thing?
-  - [[Tomasz Pluskiewicz]] (5 min) Running node.js in your browser (not the way you think)
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
