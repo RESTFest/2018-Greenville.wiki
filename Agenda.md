@@ -39,15 +39,11 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 
 ## Saturday - September 29 - Final Day! / Lightning talks / After Party
 
-- 8:30 - 9:00 : Welcome, Breakfast
-- 9:00 - 10:30 : 3 roughly ~20-30 minute talks
+- 8:30 - 10:00 : Welcome, Breakfast
+- 10:00 - 12:00 : 4 roughly ~20-30 minute talks
   - [[Andrew Anderson]] - VS Code Extensions for Fun & Profit
   - [[Tomasz Pluskiewicz]] - My Hydra obsession: .NET server, TypeScript client, web components, generic Hydra client
-  - [[Mark Freydl]] - RESTful API Requisite Ingredients
-- 10:30 - 10:45 : **Break**
-- 10:45 - 12:00 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]] - Using Web Sequence Diagrams for your APIs
-  - ???
   - [[Laura Moore|lauramoore]]  - Security and Identity in APIs?
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
@@ -56,7 +52,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[David Gardner]] - XML to DOCX
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
-  - ???
+  - [[Mark Freydl]] - RESTful API Requisite Ingredients
   - [[Ryan McAllen]] - Awesome Talking
   - ???
 - 4:30 - 4:45 : Daily Wrap Up
