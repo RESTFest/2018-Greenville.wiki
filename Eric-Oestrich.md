@@ -9,7 +9,7 @@ Elixir developer interested in writing APIs.
 Hack day:
 - https://github.com/oestrich/ex_venture/blob/master/lib/representer.ex
 - https://github.com/oestrich/ex_venture/blob/master/lib/web/views/class_view.ex
-- https://gist.github.com/oestrich/5bc9702f8d645670d66c9b948d6bfcc3
+- Representer example: https://gist.github.com/oestrich/5bc9702f8d645670d66c9b948d6bfcc3
 
 5in5 Ideas:
 - Handling crashes in your app with OTP
