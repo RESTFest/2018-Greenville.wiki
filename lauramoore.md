@@ -10,3 +10,4 @@ Do you struggle with your own brain?  How about your co-workers' brains?  Is it 
 ## Interesting Links
 
  * https://www.schneier.com/
+ * https://nordicapis.com/?s=security (Nordic APIs)
