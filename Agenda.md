@@ -56,5 +56,6 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[Ryan McAllen]] - Awesome Talking
   - ???
 - 4:30 - 4:45 : Daily Wrap Up
-- 4:45 - 6:30 : After Party!
+- 4:45 - 6:00 : Head to the After Party!
+- 6:00 - until : **After Party!**
   - [Liberty Tap Room](https://goo.gl/maps/zgDT5dA8gTB2) near the [Greenville Drive Stadium](https://goo.gl/maps/vtfakvsnSp42)
