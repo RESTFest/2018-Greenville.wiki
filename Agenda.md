@@ -62,3 +62,6 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 4:45 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
   - [Liberty Tap Room](https://goo.gl/maps/zgDT5dA8gTB2) near the [Greenville Drive Stadium](https://goo.gl/maps/vtfakvsnSp42)
+
+## Sunday - September 30 - (optional hangout) Brunch at Coffee Underground
+- 9:30 am - [[Sunday Brunch]]
