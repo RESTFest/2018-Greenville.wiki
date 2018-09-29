@@ -52,7 +52,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[David Gardner]] - XML to DOCX
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
-  - [[Mark Freydl]] - RESTful API Requisite Ingredients
+  - ???
   - [[Ryan McAllen]] - Awesome Talking
   - ???
 - 4:30 - 4:45 : Daily Wrap Up
