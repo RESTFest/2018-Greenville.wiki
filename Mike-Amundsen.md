@@ -22,6 +22,7 @@ I've been working on a set of CLI tools to make desgining, building, and documen
  * [[ AI "reading" whiteboard, writing HTML | https://www.reddit.com/r/programming/comments/9j1alv/from_wireframe_to_html_code_a_great_milestone/ ]]
  * [[ Slides | http://amundsen.com/talks/2018-09-restfest/ ]]
  * [[Sketch.systems | https://sketch.systems/ ]]
+ * [[ PlantUML for VS Code | https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml ]]
 
 <!--
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
