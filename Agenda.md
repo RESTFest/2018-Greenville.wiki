@@ -43,7 +43,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 9:00 - 10:30 : 3 roughly ~20-30 minute talks
   - [[Andrew Anderson]] - VS Code Extensions for Fun & Profit
   - [[Tomasz Pluskiewicz]] - My Hydra obsession: .NET server, TypeScript client, web components, generic Hydra client
-  - ???
+  - [[Mark Freydl]] - RESTful API Requisite Ingredients
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]] - Using Web Sequence Diagrams for your APIs
