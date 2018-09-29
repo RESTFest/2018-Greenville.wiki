@@ -16,8 +16,7 @@ Place to collect reading recommendations
 * [Never Split The Difference](https://www.amazon.com/Never-Split-Difference-Negotiating-Depended/dp/0062407805/ref=sr_1_1?ie=UTF8&qid=1538162180&sr=8-1&keywords=split+the+difference)
 * [Chariots for Apollo](https://www.amazon.com/Chariots-Apollo-Untold-Story-Behind/dp/0380802619)
 * [The Design Of Everyday Things by Don Norman](https://www.jnd.org/books/design-of-everyday-things-revised.html)
-
-### Fiction
+* [Designing Information Technology in the Postmodern Age](https://mitpress.mit.edu/books/designing-information-technology-postmodern-age)
 
 * [Ender's Game](https://www.amazon.com/Enders-Ender-Quintet-Orson-Scott/dp/0812550706/ref=sr_1_2)
 * [Night Watch](https://www.amazon.com/Night-Watch-Discworld-Terry-Pratchett/dp/0062307401/ref=sr_1_1)
