@@ -13,4 +13,19 @@ Andrew Anderson is the lead web developer at [Ronningen Design](https://ronninge
 * A brief introduction to Netlify
 * VS Code extensions for fun and profit
 
-Link to VS Live Share: https://insiders.liveshare.vsengsaas.visualstudio.com/join?6E4470011D8C03CEE143EF7CE67E2145CA9C
+## VS Code Extensions for Fun & Profit
+
+Learning Vim: https://vim-adventures.com/
+
+Extensions:
+- [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
+- [HTTP Client](https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-http-client)
+- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+- [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
+- [VSCodeVim](https://marketplace.visualstudio.com/items?itemName=vscodevim.vim) and [Vim Adventures](https://vim-adventures.com/)
+- [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) and [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
+- [VS Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
+- [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
+- [Postman Runner](https://marketplace.visualstudio.com/items?itemName=eridem.vscode-postman)
+- [Restructured Text](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext)
+- [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
