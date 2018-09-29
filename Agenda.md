@@ -44,6 +44,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[Andrew Anderson]] - VS Code Extensions for Fun & Profit
   - [[Tomasz Pluskiewicz]] - My Hydra obsession: .NET server, TypeScript client, web components, generic Hydra client
   - [[Mike Amundsen]] - Using Web Sequence Diagrams for your APIs
+  - [[Aaron Pate]] - our videographer rambles 😁 
   - [[Laura Moore|lauramoore]]  - Security and Identity in APIs?
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
