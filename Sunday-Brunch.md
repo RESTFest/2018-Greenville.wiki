@@ -10,3 +10,5 @@ If you're going to be here Sunday (September 30th), and want to hang out with ot
    - stuffed french toast
  - [[Tomasz Pluskiewicz]]
    - south west omelet + sour cream
+ - [[Jason Desrosiers]]
+   - Philly omelet
