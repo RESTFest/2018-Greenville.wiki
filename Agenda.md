@@ -57,6 +57,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[Benjamin Young|bigbluehat]] - Loving Linked Data with LevelGraph
   - [[Ryan McAllen]] - Awesome Talking
   - [[Arnaud Lauret]] - If there's time and if everyone has talked: _Standards Quizz_ or _The Lord of API Designs_ as you wish
+  - [[Stephen Mizell]] (5 min, if time) - RESTful JSON
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
