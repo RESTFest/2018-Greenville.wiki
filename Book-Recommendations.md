@@ -27,3 +27,4 @@ Place to collect reading recommendations
 * [Children of Time](https://www.goodreads.com/book/show/25499718-children-of-time)
 * [Leviathan Wakes](https://www.goodreads.com/book/show/8855321-leviathan-wakes) (and other Expanse books)
 * [Century Rain](https://www.goodreads.com/book/show/89192.Century_Rain)
+* [Wool](https://www.goodreads.com/book/show/13453029-wool-omnibus)
