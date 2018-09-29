@@ -4,4 +4,4 @@ Tech Education Advocate - Community Builder - [@fancyBike](https://twitter.com/f
 
 [Code for Greenville](http://codeforgreenville.org/) Co-Organizer/Project Lead (Code for America)
 
-https://www.pamelawoodbrowne.com/now/
+[pamelawoodbrowne.com/now](https://www.pamelawoodbrowne.com/now/)
