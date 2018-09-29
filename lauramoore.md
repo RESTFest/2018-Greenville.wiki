@@ -6,3 +6,7 @@ Co-operating across APIs requires we have some sort of manageable and shareable 
 
 ## How to have a good day
 Do you struggle with your own brain?  How about your co-workers' brains?  Is it possible to have an API for humans, based in brain science, that would help us to work better?
+
+## Interesting Links
+
+ * https://www.schneier.com/
