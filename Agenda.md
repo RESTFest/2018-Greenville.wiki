@@ -54,7 +54,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[David Gardner]] - Why do you build it?
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
-  - ???
+  - [[Benjamin Young|bigbluehat]] - ...something...maybe...
   - [[Ryan McAllen]] - Awesome Talking
   - ???
 - 4:30 - 4:45 : Daily Wrap Up
