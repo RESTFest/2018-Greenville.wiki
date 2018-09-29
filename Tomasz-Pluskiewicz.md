@@ -5,9 +5,11 @@
 Tomasz is a software developer who has worked in too many companies for a short career. Currently working remotely
 for a company called Crossover, maintaining .NET products.
 
-I my spare time I have been doing a lot of prototyping around Hydra. It started off as fascination with the 
+In my spare time I have been doing a lot of prototyping around Hydra. It started off as fascination with the 
 Semantic Web which led me to REST APIs. Hydra is the mix of the two and I have started a number of side projects
-for libraries and tools to make building Hydra APIs possible in .NET and JavaScript (browser).
+for libraries and tools to make building Hydra APIs possible in .NET and JavaScript (browser). To check them out you can go to my other GitHub at https://github.com/wikibus/
+
+To get in touch:
 
  * http://twitter.com/tpluscode
  * http://t-code.pl
