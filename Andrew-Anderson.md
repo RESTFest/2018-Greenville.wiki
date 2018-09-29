@@ -20,7 +20,7 @@ Learning Vim: https://vim-adventures.com/
 Extensions:
 - [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
 - [HTTP Client](https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-http-client)
-- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) or maybe [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 - [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
 - [VSCodeVim](https://marketplace.visualstudio.com/items?itemName=vscodevim.vim) and [Vim Adventures](https://vim-adventures.com/)
 - [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) and [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
