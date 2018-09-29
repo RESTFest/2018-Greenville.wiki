@@ -6,3 +6,5 @@ If you're going to be here Sunday (September 30th), and want to hang out with ot
    - stuffed french toast, pancakes
  - [[Mike Amundsen]]
    - Classic Breakfast (2 eggs) + Veggie Sausage with Home Fries
+ - [[Eric Oestrich]]
+   - stuffed french toast
