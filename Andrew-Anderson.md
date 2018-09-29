@@ -13,4 +13,4 @@ Andrew Anderson is the lead web developer at [Ronningen Design](https://ronninge
 * A brief introduction to Netlify
 * VS Code extensions for fun and profit
 
-Link to VS Live Share: https://insiders.liveshare.vsengsaas.visualstudio.com/join?E8D689DD7808E02EA362F74A06607257C3B7
+Link to VS Live Share: https://insiders.liveshare.vsengsaas.visualstudio.com/join?6E4470011D8C03CEE143EF7CE67E2145CA9C
