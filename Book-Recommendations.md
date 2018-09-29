@@ -15,6 +15,7 @@ Place to collect reading recommendations
 * [The ETTO Principle](https://www.amazon.com/ETTO-Principle-Efficiency-Thoroughness-Trade-Off-Sometimes/dp/0754676781)
 * [Never Split The Difference](https://www.amazon.com/Never-Split-Difference-Negotiating-Depended/dp/0062407805/ref=sr_1_1?ie=UTF8&qid=1538162180&sr=8-1&keywords=split+the+difference)
 * [Chariots for Apollo](https://www.amazon.com/Chariots-Apollo-Untold-Story-Behind/dp/0380802619)
+* [The Design Of Everyday Things by Don Norman](https://www.jnd.org/books/design-of-everyday-things-revised.html)
 
 ### Fiction
 
