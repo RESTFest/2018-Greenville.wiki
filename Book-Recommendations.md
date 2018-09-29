@@ -17,6 +17,7 @@ Place to collect reading recommendations
 * [Chariots for Apollo](https://www.amazon.com/Chariots-Apollo-Untold-Story-Behind/dp/0380802619)
 * [The Design Of Everyday Things by Don Norman](https://www.jnd.org/books/design-of-everyday-things-revised.html)
 * [Designing Information Technology in the Postmodern Age](https://mitpress.mit.edu/books/designing-information-technology-postmodern-age)
+* [How to have a Good Day](https://www.goodreads.com/book/show/28370086-how-to-have-a-good-day)
 
 ### Fiction 
 
