@@ -52,7 +52,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Mike Campbell]] - TBD
-  - ???
+  - [[Shelby Switzer]] - Putting the 1-1 in Publ1c 1nfrastructure
   - [[David Gardner]] - XML to DOCX
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
