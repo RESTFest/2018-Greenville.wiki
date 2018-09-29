@@ -25,6 +25,7 @@ Extensions:
 - [VSCodeVim](https://marketplace.visualstudio.com/items?itemName=vscodevim.vim) and [Vim Adventures](https://vim-adventures.com/)
 - [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) and [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
 - [VS Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
+- [VS Live Share Audio](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-audio)
 - [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
 - [Postman Runner](https://marketplace.visualstudio.com/items?itemName=eridem.vscode-postman)
 - [Restructured Text](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext)
