@@ -61,6 +61,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
   - [[Arnaud Lauret]] (5 min, if time) - You say potato. I say potahto. 
    - [[Laura Moore | lauramoore]] (5 min) Cross Check Patterns - TDD for your team meetings
   - [[Dustin Getz]] (5 min) GraphQL vs Links: are they two sides of the same thing?
+  - [[Tomasz Pluskiewicz]] (5 min) Running node.js in your browser (not the way you think)
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
