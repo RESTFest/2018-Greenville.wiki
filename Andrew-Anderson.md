@@ -30,3 +30,5 @@ Extensions:
 - [Postman Runner](https://marketplace.visualstudio.com/items?itemName=eridem.vscode-postman)
 - [Restructured Text](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext)
 - [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
+
+Also, [I](https://marketplace.visualstudio.com/items?itemName=teabyii.ayu) [love](https://marketplace.visualstudio.com/items?itemName=Sujan.code-blue) [dark](https://marketplace.visualstudio.com/items?itemName=jolaleye.horizon-theme-vscode) [themes](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme). [Really](https://marketplace.visualstudio.com/items?itemName=sdras.night-owl). [A lot](https://marketplace.visualstudio.com/items?itemName=arcticicestudio.nord-visual-studio-code).
