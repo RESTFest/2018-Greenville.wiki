@@ -26,10 +26,14 @@ Extensions:
 - [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) and [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
 - [VS Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
 - [VS Live Share Audio](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-audio)
+
+From other folks!
 - [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
 - [Postman Runner](https://marketplace.visualstudio.com/items?itemName=eridem.vscode-postman)
 - [Restructured Text](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext)
 - [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
+
+And I forgot to mention this one:
 - [VSpaceCode](https://github.com/VSpaceCode/VSpaceCode#keybindings)
 
 Also, [I](https://marketplace.visualstudio.com/items?itemName=teabyii.ayu) [love](https://marketplace.visualstudio.com/items?itemName=Sujan.code-blue) [dark](https://marketplace.visualstudio.com/items?itemName=jolaleye.horizon-theme-vscode) [themes](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme). [Really](https://marketplace.visualstudio.com/items?itemName=sdras.night-owl). [A lot](https://marketplace.visualstudio.com/items?itemName=arcticicestudio.nord-visual-studio-code).
