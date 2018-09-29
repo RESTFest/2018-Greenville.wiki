@@ -57,7 +57,7 @@ Coming to the early tutorial day on [Workshop Wednesday](https://github.com/REST
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
   - ???
-  - ???
+  - [[Ryan McAllen]] - Awesome Talking
   - ???
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:30 : After Party!
