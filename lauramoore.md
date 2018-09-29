@@ -4,8 +4,7 @@ Looking forward to my first RestFest,  I've developed a few integration applicat
 ## Security and Identity in API?
 Co-operating across APIs requires we have some sort of manageable and shareable identity.  I'm curious to learn what the room thinks about where we are with regard to this, and the good, the bad, the ugly with what's been tried already.
 
-## How to have a good day
-Do you struggle with your own brain?  How about your co-workers' brains?  Is it possible to have an API for humans, based in brain science, that would help us to work better?
+[Post and Notes](https://lauramoore.github.io/posts/security-and-identity-for-apis)
 
 ## Interesting Links
 
