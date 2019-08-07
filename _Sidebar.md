@@ -1,7 +1,7 @@
 [[Home]]<br>
 [[Agenda]]<br>
 [[People]]<br>
-[[HackDay]]<br>
+[[Code Day|CodeDay]]<br>
 [[Book Recommendations]]
 
 [REST Fest East 2018](https://2018.restfest.org/east/)<br>
